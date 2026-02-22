@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- header start -->
+    <nav
+      class="w-full py-6 px-4 lg:px-40 flex justify-between items-center z-50"
+    >
+      <div class="flex items-center">
+        <a href="home.html" aria-label="Home">
+          <img
+            src="../src/images/logo.png"
+            alt="Love Travel Agency Logo"
+            class="h-10 object-contain"
+          />
+        </a>
+      </div>
+
+      <nav class="hidden lg:flex items-center">
+        <ul class="flex items-center text-[15px] font-medium text-gray-800">
+          <li class="flex items-center">
+            <a
+              href="home.html"
+              class="text-[#5e66f5] hover:text-[#4b52c4] transition-colors duration-200"
+              >Home</a
+            >
+            <div class="mx-5 flex flex-col gap-[3px]" aria-hidden="true">
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-b-full"></span>
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-t-full"></span>
+            </div>
+          </li>
+
+          <li class="flex items-center">
+            <a
+              href="travel.html"
+              class="hover:text-[#5e66f5] transition-colors duration-200"
+              >Travel</a
+            >
+            <div class="mx-5 flex flex-col gap-[3px]" aria-hidden="true">
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-b-full"></span>
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-t-full"></span>
+            </div>
+          </li>
+
+          <li class="flex items-center">
+            <a
+              href="pages.html"
+              class="hover:text-[#5e66f5] transition-colors duration-200"
+              >Pages</a
+            >
+            <div class="mx-5 flex flex-col gap-[3px]" aria-hidden="true">
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-b-full"></span>
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-t-full"></span>
+            </div>
+          </li>
+
+          <li class="flex items-center">
+            <a
+              href="shop.html"
+              class="hover:text-[#5e66f5] transition-colors duration-200"
+              >Shop</a
+            >
+            <div class="mx-5 flex flex-col gap-[3px]" aria-hidden="true">
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-b-full"></span>
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-t-full"></span>
+            </div>
+          </li>
+
+          <li class="flex items-center">
+            <a
+              href="#"
+              class="hover:text-[#5e66f5] transition-colors duration-200"
+              >Blog</a
+            >
+            <div class="mx-5 flex flex-col gap-[3px]" aria-hidden="true">
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-b-full"></span>
+              <span class="w-1 h-[2px] bg-[#5D5FEF] rounded-t-full"></span>
+            </div>
+          </li>
+
+          <li class="flex items-center">
+            <a
+              href="#"
+              class="hover:text-[#5e66f5] transition-colors duration-200"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-5">
+        <button class="text-gray-700" aria-label="Toggle Menu">
+          <img src="../src/icons/Menu.svg" alt="" />
+        </button>
+
+        <a
+          href="#"
+          class="hidden sm:inline-flex bg-[#5D5FEF] text-white font-semibold text-sm py-2.5 px-6 rounded shadow-sm transition-all duration-200"
+        >
+          Search
+        </a>
+      </div>
+    </nav>
+    <!-- header emd -->
+
+    <!-- section 1 of travel start -->
+    <section
+      class="relative w-full h-[60vh] min-h-[400px] flex items-center justify-center bg-cover bg-center"
+      style="background-image: url(../src/images/Chao\ Phraya.jpg)"
+    >
+      <div class="absolute inset-0 bg-black/30 z-0"></div>
+
+      <h1
+        class="relative z-10 text-white text-5xl md:text-7xl font-black tracking-tight drop-shadow-lg"
+      >
+        Our Packages
+      </h1>
+
+      <div
+        class="absolute bottom-0 left-0 w-full px-6 lg:px-40 py-8 flex justify-between items-end z-20"
+      >
+        <div
+          class="flex items-center gap-8 text-white/90 text-xs font-bold tracking-[0.15em] uppercase"
+        >
+          <button class="flex items-center gap-2 transition-colors group">
+            Price
+            <img class="w-3 h-3" src="../src/icons/arrow-down.svg" alt="" />
+          </button>
+
+          <button class="flex items-center gap-2 transition-colors group">
+            Name
+            <img class="w-3 h-3" src="../src/icons/arrow-down.svg" alt="" />
+          </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <button class="p-2 rounded shadow-sm">
+            <img class="w-5 h-5" src="../src/icons/Menu2.svg" alt="" />
+          </button>
+
+          <button class="p-2 rounded shadow-sm">
+            <img class="w-5 h-5" src="../src/icons/Menu3.svg" alt="" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- section 1 of travel end -->
+
+    <!-- section 2 of travel start -->
+    <section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-16">
+      <div class="flex flex-col lg:flex-row gap-12 items-start">
+        <aside class="w-full lg:w-[25%] flex flex-col gap-10">
+          <div>
+            <label class="block text-[15px] font-bold text-gray-900 mb-3"
+              >Select your destination :</label
+            >
+            <div class="relative">
+              <input
+                type="text"
+                placeholder="All Destinations"
+                class="w-full bg-gray-100 border-none rounded px-4 py-3 text-sm text-gray-500 outline-none focus:ring-2 focus:ring-[#5e66f5] transition-all"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[15px] font-bold text-gray-900 mb-3"
+              >Select your date :</label
+            >
+            <div class="relative">
+              <input
+                type="date"
+                class="w-full bg-white border border-gray-100 rounded px-4 py-3 text-sm text-gray-400 outline-none focus:border-[#5e66f5] transition-all"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[15px] font-bold text-gray-900 mb-4"
+              >Typologies :</label
+            >
+            <div class="grid grid-cols-2 gap-y-3 gap-x-2">
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Sports Activities</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Family-Friendly</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Heritage Tours</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Road Trips</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Budget Travel</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Culinary Tourism</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Eco-tourism</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Adventure Travel</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Beach Holidays</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Cultural Tours</span>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-center mb-4">
+              <label class="text-[15px] font-bold text-gray-900"
+                >Max Price :</label
+              >
+              <span class="text-[13px] text-gray-500">$ 5000</span>
+            </div>
+            <input
+              type="range"
+              min="0"
+              max="5000"
+              class="w-full h-1 bg-gray-200 rounded-lg appearance-none accent-gray-600"
+            />
+            <div class="mt-4">
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500"
+                  >See only promotions</span
+                >
+              </label>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-100 pt-6">
+            <div class="flex justify-between items-center mb-4">
+              <label class="text-[15px] font-bold text-gray-900"
+                >Durations :</label
+              >
+              <img class="w-4 h-4" src="../src/icons/arrow-up.svg" alt="" />
+            </div>
+            <div class="grid grid-cols-2 gap-y-3 gap-x-2">
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">1 Week</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">10 Days</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">15 Days</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">5 Days</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-100 pt-6">
+            <div class="flex justify-between items-center mb-4">
+              <label class="text-[15px] font-bold text-gray-900"
+                >Difficulty :</label
+              >
+              <img class="w-4 h-4" src="../src/icons/arrow-up.svg" alt="" />
+            </div>
+            <div class="grid grid-cols-2 gap-y-3 gap-x-2">
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Challenging</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Difficult</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Easy</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">Medium</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="border-t border-gray-100 pt-6">
+            <div class="flex justify-between items-center mb-4">
+              <label class="text-[15px] font-bold text-gray-900"
+                >Min Age :</label
+              >
+              <img class="w-4 h-4" src="../src/icons/arrow-up.svg" alt="" />
+            </div>
+            <div class="grid grid-cols-2 gap-y-3 gap-x-2">
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">0</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">16</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">18</span>
+              </label>
+              <label class="flex items-center gap-3 group">
+                <input
+                  type="checkbox"
+                  class="peer w-4 h-4 rounded border-gray-300 text-[#5e66f5] focus:ring-[#5e66f5]"
+                />
+                <span class="text-[13px] text-gray-500">5</span>
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <div class="w-full lg:w-[75%]">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- card 1 -->
+            <div
+              class="max-w-sm bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
+            >
+              <div class="relative h-56">
+                <img
+                  src="../src/images/Chiang Mai.jpg"
+                  alt="Chiang Mai"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+
+              <div class="p-6">
+                <div
+                  class="flex items-center justify-between bg-white shadow-xs rounded-lg p-3 mb-6"
+                >
+                  <div class="flex items-center gap-2 font-medium text-sm">
+                    <img
+                      class="w-4 h-4 mr-1.5"
+                      src="../src/icons/Clock.svg"
+                      alt=""
+                    />
+                    1 Week
+                  </div>
+                  <div class="flex gap-3">
+                    <img
+                      class="w-4 h-4 mr-1.5"
+                      src="../src/icons/Mail.svg"
+                      alt=""
+                    />
+                    <img src="../src/icons/Location.svg" alt="" />
+                  </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mb-1">
+                  Chiang Mai
+                </h2>
+                <p class="flex items-center gap-1 text-gray-500 text-sm mb-4">
+                  <img
+                    class="w-3.5 h-3.5 mr-1"
+                    src="../src/icons/Location Card.svg"
+                    alt=""
+                  />
+                  Thailand
+                </p>
+
+                <p
+                  class="text-gray-500 text-base leading-relaxed border-b border-gray-100 pb-6 mb-6"
+                >
+                  Visit the temples and the Chiang Mai Night Bazaar, a huge huge
+                  market located on Chiang Klan Road.
+                </p>
+
+                <div class="flex items-center justify-between">
+                  <button
+                    class="bg-[#5D5FEF] text-white font-bold py-3 px-8 rounded-lg transition duration-200"
+                  >
+                    Details
+                  </button>
+                  <div class="text-right">
+                    <span class="block text-xs text-gray-400 font-medium"
+                      >From</span
+                    >
+                    <span class="text-2xl font-black text-gray-900">$ 500</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- card 2 -->
+            <div
+              class="max-w-sm bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
+            >
+              <div class="relative h-56">
+                <img
+                  src="../src/images/Chao Phraya.jpg"
+                  class="w-full h-full object-cover transition-transform duration-500"
+                  alt="Chao Phraya"
+                />
+                <span
+                  class="absolute top-4 right-4 bg-[#14B9D5] text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest"
+                >
+                  Sale
+                </span>
+              </div>
+
+              <div class="p-6">
+                <div
+                  class="flex items-center justify-between bg-white shadow-xs rounded-lg p-3 mb-6"
+                >
+                  <div class="flex items-center gap-2 font-medium text-sm">
+                    <img
+                      class="w-4 h-4 mr-1.5"
+                      src="../src/icons/Clock2.svg"
+                      alt=""
+                    />
+                    5 Days
+                  </div>
+                  <div class="flex gap-3">
+                    <img class="w-4 h-4" src="../src/icons/Mail2.svg" alt="" />
+                    <img
+                      class="w-4 h-4"
+                      src="../src/icons/Location2.svg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mb-1">
+                  Chao Phraya
+                </h2>
+                <p class="flex items-center gap-1 text-gray-500 text-sm mb-4">
+                  <img
+                    class="w-3.5 h-3.5 mr-1.5"
+                    src="../src/icons/Location Card2.svg"
+                    alt=""
+                  />
+                  Thailand
+                </p>
+
+                <p
+                  class="text-gray-500 text-base leading-relaxed border-b border-gray-100 pb-6 mb-6"
+                >
+                  With convenient transportation and a small group size, you'll
+                  have the ultimate personalized tour experience.
+                </p>
+
+                <div class="flex items-center justify-between">
+                  <button
+                    class="bg-[#14B9D5] text-white font-bold py-3 px-8 rounded-lg transition duration-200"
+                  >
+                    Details
+                  </button>
+
+                  <div class="text-right">
+                    <span class="block text-xs text-gray-400 font-medium"
+                      >From</span
+                    >
+                    <div class="flex items-baseline gap-1">
+                      <span class="text-2xl font-black text-gray-900"
+                        >$ 480</span
+                      >
+                      <span
+                        class="text-sm text-gray-300 line-through font-medium"
+                        >$ 540</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 3 -->
+            <div
+              class="max-w-sm bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
+            >
+              <div class="relative h-56">
+                <img
+                  src="../src/images/Bangkok.jpg"
+                  class="w-full h-full object-cover transition-transform duration-500"
+                  alt="Chao Phraya"
+                />
+                <span
+                  class="absolute top-4 right-4 bg-[#BA71DA] text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest"
+                >
+                  Sale
+                </span>
+              </div>
+
+              <div class="p-6">
+                <div
+                  class="flex items-center justify-between bg-white shadow-xs rounded-lg p-3 mb-6"
+                >
+                  <div class="flex items-center gap-2 font-medium text-sm">
+                    <img
+                      class="w-4 h-4 mr-1.5"
+                      src="../src/icons/Clock3.svg"
+                      alt=""
+                    />
+                    5 Days
+                  </div>
+                  <div class="flex gap-3">
+                    <img class="w-4 h-4" src="../src/icons/Mail3.svg" alt="" />
+                    <img
+                      class="w-4 h-4"
+                      src="../src/icons/Location3.svg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mb-1">
+                  Chao Phraya
+                </h2>
+                <p class="flex items-center gap-1 text-gray-500 text-sm mb-4">
+                  <img
+                    class="w-3.5 h-3.5 mr-1.5"
+                    src="../src/icons/Location Card2.svg"
+                    alt=""
+                  />
+                  Thailand
+                </p>
+
+                <p
+                  class="text-gray-500 text-base leading-relaxed border-b border-gray-100 pb-6 mb-6"
+                >
+                  With convenient transportation and a small group size, you'll
+                  have the ultimate personalized tour experience.
+                </p>
+
+                <div class="flex items-center justify-between">
+                  <button
+                    class="bg-[#BA71DA] text-white font-bold py-3 px-8 rounded-lg transition duration-200"
+                  >
+                    Details
+                  </button>
+
+                  <div class="text-right">
+                    <span class="block text-xs text-gray-400 font-medium"
+                      >From</span
+                    >
+                    <div class="flex items-baseline gap-1">
+                      <span class="text-2xl font-black text-gray-900"
+                        >$ 480</span
+                      >
+                      <span
+                        class="text-sm text-gray-300 line-through font-medium"
+                        >$ 540</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card 4 -->
+            <div
+              class="max-w-sm bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100"
+            >
+              <div class="relative h-56">
+                <img
+                  src="../src/images/nara.jpg"
+                  class="w-full h-full object-cover transition-transform duration-500"
+                  alt="Chao Phraya"
+                />
+                <span
+                  class="absolute top-4 right-4 bg-[#F76570] text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest"
+                >
+                  Sale
+                </span>
+              </div>
+
+              <div class="p-6">
+                <div
+                  class="flex items-center justify-between bg-white shadow-xs rounded-lg p-3 mb-6"
+                >
+                  <div class="flex items-center gap-2 font-medium text-sm">
+                    <img
+                      class="w-4 h-4 mr-1.5"
+                      src="../src/icons/Clock3.svg"
+                      alt=""
+                    />
+                    5 Days
+                  </div>
+                  <div class="flex gap-3">
+                    <img class="w-4 h-4" src="../src/icons/Mail3.svg" alt="" />
+                    <img
+                      class="w-4 h-4"
+                      src="../src/icons/Location3.svg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mb-1">
+                  Chao Phraya
+                </h2>
+                <p class="flex items-center gap-1 text-gray-500 text-sm mb-4">
+                  <img
+                    class="w-3.5 h-3.5 mr-1.5"
+                    src="../src/icons/Location Card2.svg"
+                    alt=""
+                  />
+                  Thailand
+                </p>
+
+                <p
+                  class="text-gray-500 text-base leading-relaxed border-b border-gray-100 pb-6 mb-6"
+                >
+                  With convenient transportation and a small group size, you'll
+                  have the ultimate personalized tour experience.
+                </p>
+
+                <div class="flex items-center justify-between">
+                  <button
+                    class="bg-[#F76570] text-white font-bold py-3 px-8 rounded-lg transition duration-200"
+                  >
+                    Details
+                  </button>
+
+                  <div class="text-right">
+                    <span class="block text-xs text-gray-400 font-medium"
+                      >From</span
+                    >
+                    <div class="flex items-baseline gap-1">
+                      <span class="text-2xl font-black text-gray-900"
+                        >$ 480</span
+                      >
+                      <span
+                        class="text-sm text-gray-300 line-through font-medium"
+                        >$ 540</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center items-center gap-2 mt-16">
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#5D5FEF] text-white text-sm font-bold shadow-md"
+            >
+              1
+            </button>
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#434A54] text-white text-sm font-bold shadow-md"
+            >
+              2
+            </button>
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#434A54] text-white text-sm font-bold shadow-md"
+            >
+              3
+            </button>
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#434A54] text-white text-sm font-bold shadow-md"
+            >
+              4
+            </button>
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#434A54] text-white text-sm font-bold shadow-md"
+            >
+              5
+            </button>
+            <button
+              class="w-10 h-10 flex items-center justify-center rounded bg-[#434A54] text-white text-sm font-bold shadow-md"
+            >
+              6
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 2 of travel end -->
+
+    <!-- footer start -->
+    <footer class="relative w-full py-24 px-6 lg:px-12 overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img
+          src="../src/images/images-footer.jpg"
+          alt="Footer Background"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-[#343a40]/90"></div>
+      </div>
+
+      <div
+        class="relative z-10 max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-start gap-16 lg:gap-4"
+      >
+        <div class="w-full lg:w-1/2">
+          <h2
+            class="text-4xl md:text-5xl lg:text-[56px] font-black text-white leading-[1.1]"
+          >
+            Travel beyond your<br />
+            imagination, with our<br />
+            Travel Agency!
+          </h2>
+        </div>
+
+        <div
+          class="w-full lg:w-1/2 flex flex-col sm:flex-row gap-12 sm:gap-24 lg:justify-end"
+        >
+          <div>
+            <h5 class="text-white font-bold text-[17px] mb-6">Address</h5>
+            <div class="text-gray-300 text-[14px] leading-7 mb-8 font-medium">
+              <p>1080 Brickell Ave</p>
+              <p>Miami - Florida</p>
+              <p>U.S. of America</p>
+            </div>
+
+            <div class="flex items-center gap-4">
+              <a href="#" class="">
+                <img
+                  src="../src/icons/facebook.svg"
+                  class="w-8 h-8"
+                  alt="Facebook"
+                />
+              </a>
+              <a href="#" class="">
+                <img
+                  src="../src/icons/twitter.svg"
+                  class="w-8 h-8"
+                  alt="Twitter"
+                />
+              </a>
+              <a href="#" class=" ">
+                <img
+                  src="../src/icons/youtube.svg"
+                  class="w-8 h-8"
+                  alt="YouTube"
+                />
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h5 class="text-white font-bold text-[17px] mb-6">Contact</h5>
+            <a
+              href="mailto:info@travel.com"
+              class="inline-block bg-[#5D5FEF] text-white font-bold text-[13px] py-3.5 px-8 rounded shadow-md transition-colors mb-6"
+            >
+              info@travel.com
+            </a>
+            <p class="text-white font-bold text-lg tracking-wide">
+              + 01 483 593 284
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- footer end -->
+  </body>
+</html>
